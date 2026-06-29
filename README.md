@@ -24,9 +24,10 @@ A Python console application that simulates a bowling scorecard for up to four p
 .
 ├── bowling_game.py          # Core scoring logic
 ├── bowling_game_menu.py     # Console interface and gameplay
-├── User Manual.pdf
-├── Technical Manual.pdf
-└── README.md
+├── README.md
+└── Manuals
+    ├── User Manual.pdf
+    └── Technical Manual.pdf
 ```
 
 ---
